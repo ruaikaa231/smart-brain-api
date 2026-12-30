@@ -7,11 +7,11 @@ const knex = require('knex')({
   client: 'pg',
   connection: {
     // this is the same as localhost
-    host: 'https://smart-brain-api-pd6o.onrender.com',
-    // port: 3306,
-    user: 'postgres',
-    password: '',
-    database: 'smart-brain',
+    host: process.env.DATABASE_HOST,
+    port: 5432,
+    user: process.env.DATABASE_USER,
+    password: process.env.DATABASE_PW,
+    database: process.env.DATABASE_DB,
   },
 });
 
